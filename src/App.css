@@ -32,15 +32,18 @@ body {
 }
 
 /* ===== Card Section ===== */
+/* ===== Card Section ===== */
 .card-section {
+  margin-top: 100px;
   display: flex;
   justify-content: center;
-  align-items: center;
-  gap: 10.5rem; /* spacing between cards */
-  flex: 1;
-  padding: 3rem 1rem;
-  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 4rem; /* balanced spacing between cards */
+  padding: 3rem 2rem;
+  flex-wrap: nowrap; /* ❗ keeps all cards in one line */
+  overflow-x: auto; /* ✅ adds horizontal scroll if screen is narrow */
 }
+
 
 /* ===== Cards ===== */
 .card {
@@ -67,6 +70,7 @@ body {
   object-fit: contain;
   padding: 1.5rem;
   border-bottom: 1px solid #eee;
+  margin-left: 10px;
 }
 
 /* Card Title */
